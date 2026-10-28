@@ -62,7 +62,7 @@ if __name__ == "__main__":
     which = sys.argv[1] if len(sys.argv) > 1 else "smallgpt_new_checkpoint_v2_fp16.pt"
     model = load_untrained_model() if which == "untrained" else load_trained_model(which)
 
-    prompt = "as i was trying to get this girl"
+    prompt = "once up on a time"
     print(f"Model: {which}\nPrompt: {prompt}\n")
     print("--- Greedy ---")
     print(generate(model, prompt, greedy=True))
