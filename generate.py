@@ -6,7 +6,7 @@ from model import TinyGPT
 CHECKPOINT_PATH = "smallgpt_new_checkpoint_v2_fp16.pt"
 DEVICE = "cpu" 
 
-# Only used for the untrained (BEFORE) model. Same config the real model was trained with.
+
 DEFAULT_CONFIG = dict(vocab_size=50257, context_length=256,
                       embed_dim=384, num_heads=6, num_layers=6)
 
