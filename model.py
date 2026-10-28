@@ -96,7 +96,6 @@ if __name__ == "__main__":
     logits = model(x)
 
     assert logits.shape == (2, 256, 50257), logits.shape
-    #The missing piece is that the model predicts a next token for every position in the input sequence, not just one token for the entire input.
     assert n_params == 30_044_544, n_params
     assert model.lm_head.weight is model.token_embedding.weight
     #The assertion checks whether both layers use the exact same weight matrix
